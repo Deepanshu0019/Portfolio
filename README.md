@@ -2,7 +2,7 @@ Welcome to my portfolio!
 I am a Data Analyst fresher passionate about turning raw data into meaningful insights using modern tools and techniques.
 
 Link To Portfolio :-
-
+deepanshu-portfolio-19.netlify.app
 
  Landing Page :-
  
